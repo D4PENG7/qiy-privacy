@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栖影 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 16px 64px;
+    background: #f6f1e8; color: #2b2724;
+    font: 16px/1.75 -apple-system, "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: 1px; }
+  .meta { color: #6f665c; font-size: 14px; margin-bottom: 28px; }
+  h2 { font-size: 20px; margin: 36px 0 12px; padding-top: 4px; }
+  h3 { font-size: 16px; margin: 22px 0 8px; }
+  p, li { font-size: 15px; }
+  ul, ol { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .card {
+    background: #fffdf8; border: 1px solid #e6ddd0; border-radius: 16px;
+    padding: 18px 20px; margin: 18px 0;
+  }
+  .strong { font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+  th, td { border: 1px solid #e6ddd0; padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #f1e9dc; font-weight: 600; }
+  .mail { font-weight: 600; }
+  footer { margin-top: 44px; color: #6f665c; font-size: 13px; border-top: 1px solid #e6ddd0; padding-top: 16px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #171614; color: #ece5da; }
+    .meta, footer { color: #a49a8d; }
+    .card { background: #201e1b; border-color: #34302a; }
+    th { background: #26231f; }
+    th, td { border-color: #34302a; }
+    footer { border-color: #34302a; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>栖影 隐私政策</h1>
+  <div class="meta">
+    生效日期：2026 年 12 月 12 日　·　适用版本：1.0.3 及以上<br>
+    开发者：栖影（个人开发者）　·　联系邮箱：532681373@qq.com
+  </div>
+
+  <h2>一、我们是谁</h2>
+  <p>「栖影」（以下简称「本应用」）是一款运行在 HarmonyOS 设备上的本地照片 / 视频管理工具，提供拍照、录像、从系统相册导入、按日期浏览、合集整理、回收站与导出到相册等功能。</p>
+  <p>本应用由个人开发者独立开发与维护。关于本政策的任何问题，可通过 <span class="mail">532681373@qq.com</span> 与我们联系。</p>
+  <p>本应用<strong>不是</strong>社交软件，<strong>没有</strong>账号体系，<strong>没有</strong>服务器，<strong>没有</strong>任何形式的数据上传或云端同步。</p>
+
+  <h2>二、核心承诺</h2>
+  <div class="card">
+    <ol>
+      <li><span class="strong">不收集</span>：我们不会收集、上传、出售或共享你的照片、视频、位置、通讯录、设备标识符、使用行为等任何个人信息。</li>
+      <li><span class="strong">不联网</span>：本应用未申请网络权限，代码中没有任何网络请求（无 HTTP、无 WebView、无统计 SDK、无广告 SDK、无第三方 SDK）。</li>
+      <li><span class="strong">只在本机</span>：你拍摄或导入的照片、视频、位置信息和整理数据，全部保存在你自己的设备上。</li>
+      <li><span class="strong">你完全掌控</span>：你可以随时删除照片、清空回收站、关闭位置记录、更换存储文件夹，或卸载本应用。</li>
+    </ol>
+  </div>
+
+  <h2>三、我们处理哪些信息、为什么处理</h2>
+  <p>本应用对信息的处理全部发生在你的设备本地，处理目的仅限于「让你能拍照、看照片、整理照片」。</p>
+
+  <h3>3.1 照片与视频</h3>
+  <ul>
+    <li>内容：你通过本应用拍摄的照片、录制的视频，以及你从系统相册导入的照片。</li>
+    <li>目的：保存与展示你的影像内容。</li>
+    <li>说明：从系统相册导入是<strong>复制一份副本</strong>到指定文件夹，原图仍保留在系统相册中；删除本应用里的副本不会影响系统相册中的原图。</li>
+  </ul>
+
+  <h3>3.2 拍摄位置信息（可关闭）</h3>
+  <ul>
+    <li>内容：拍摄时获取的经纬度坐标，以及由此解析出的地点名称（如「江苏省苏州市姑苏区」）。</li>
+    <li>目的：给照片 / 视频记录拍摄地点，便于按地点回忆与导航；地点名称由系统地理编码服务在本机解析。</li>
+    <li>来源：仅在拍摄瞬间向系统申请一次定位，<strong>不做后台定位、不做轨迹记录、不持续采集</strong>。</li>
+    <li>你可以关闭：设置 → 数据 → 「拍照记录位置」。关闭后本应用<strong>不会再申请定位权限</strong>，新拍摄的照片 / 视频不写入任何位置信息（已有照片的位置不会被清除）。</li>
+  </ul>
+
+  <h3>3.3 照片元数据</h3>
+  <ul>
+    <li>内容：拍摄时间、文件大小、图片宽高、视频时长、导入来源、是否已导出到相册等。</li>
+    <li>目的：用于排序、分组、去重、显示与避免重复导出。</li>
+    <li>说明：保存在本应用沙箱内的本地数据库中，不会离开设备。</li>
+  </ul>
+
+  <h3>3.4 你的整理数据</h3>
+  <ul>
+    <li>内容：合集名称、简介、合集封面、照片与合集的对应关系、自定义地点名、回收站删除时间。</li>
+    <li>目的：实现合集整理与回收站恢复功能。</li>
+    <li>说明：其中一部分会写入照片文件夹内的 <code>栖影数据.txt</code>（纯文本），用于重装应用后恢复整理结构。</li>
+  </ul>
+
+  <h3>3.5 设置项</h3>
+  <ul>
+    <li>内容：深浅色模式、主题色、照片存放目录授权、隐私政策同意状态、是否记录拍摄位置。</li>
+    <li>目的：记住你的偏好。</li>
+    <li>说明：保存在本应用沙箱的本地配置中。</li>
+  </ul>
+
+  <h3>3.6 我们不会处理的信息</h3>
+  <ul>
+    <li>通讯录、通话记录、短信、日历、剪贴板内容；</li>
+    <li>设备唯一标识符（IMEI / OAID / SN 等）、手机号、账号信息；</li>
+    <li>你使用其他应用的行为、应用列表；</li>
+    <li>你的精确位置轨迹、后台位置；</li>
+    <li>生物识别信息、健康数据、金融账户信息；</li>
+    <li>相册中你没有主动选中的照片。</li>
+  </ul>
+
+  <h2>四、信息保存在哪里</h2>
+  <table>
+    <tr><th>数据</th><th>保存位置</th><th>是否离开设备</th></tr>
+    <tr><td>照片、视频</td><td>你选择的文件夹（默认 <code>Download/栖影</code>）</td><td>否</td></tr>
+    <tr><td>回收站中的文件</td><td>同目录下的 <code>回收站/</code> 子文件夹（保留 30 天）</td><td>否</td></tr>
+    <tr><td>合集结构、地点名、设置</td><td>同目录下的 <code>栖影数据.txt</code></td><td>否</td></tr>
+    <tr><td>索引数据库（时间、大小、哈希、删除状态等）</td><td>应用沙箱内部</td><td>否</td></tr>
+    <tr><td>缩略图、视频封面</td><td>应用沙箱缓存目录</td><td>否</td></tr>
+    <tr><td>偏好设置</td><td>应用沙箱内的本地配置</td><td>否</td></tr>
+  </table>
+  <p><strong>本应用不会将上述任何数据上传到服务器，也不存在「云端备份」。</strong></p>
+
+  <h2>五、权限使用说明</h2>
+  <p>本应用仅在实现对应功能时申请必要权限，并遵循「最小必要」原则。</p>
+  <table>
+    <tr><th>权限</th><th>用途</th><th>触发时机</th><th>拒绝后的影响</th><th>是否必需</th></tr>
+    <tr><td>相机（CAMERA）</td><td>拍照、录像</td><td>首次进入拍摄页</td><td>无法拍照 / 录像，其它功能正常</td><td>核心功能必需</td></tr>
+    <tr><td>麦克风（MICROPHONE）</td><td>为录像录制声音</td><td>首次切换到「录像」</td><td>无法录像（仍可拍照）</td><td>录像必需</td></tr>
+    <tr><td>位置（LOCATION / APPROXIMATELY_LOCATION）</td><td>记录拍摄地点</td><td>首次拍摄且开关开启时</td><td>照片 / 视频不带位置，其它功能正常</td><td>可选，可在设置中关闭</td></tr>
+    <tr><td>文件访问持久化（FILE_ACCESS_PERSIST）</td><td>记住你选择的照片文件夹，重启后仍可读写</td><td>选择存储目录时</td><td>每次启动需重新选择目录</td><td>必需（否则无法保存内容）</td></tr>
+  </table>
+  <p>本应用<strong>不申请</strong>网络权限、通讯录、短信、通话记录、后台定位、剪贴板读取等权限。</p>
+  <p>所有权限都可以在系统「设置 → 应用 → 栖影 → 权限」中随时撤回；撤回后对应功能不可用，但不影响已保存的照片与视频。</p>
+
+  <h2>六、信息的对外提供</h2>
+  <ol>
+    <li>我们不会向任何第三方提供、出售、共享你的个人信息。</li>
+    <li><strong>分享</strong>：当你在应用内点击「分享」时，会调起系统分享面板。你选择目标应用后，由该系统应用接收你主动选中的文件；接收方如何处理数据，适用其自身的隐私政策，与本应用无关。</li>
+    <li><strong>导出到系统相册</strong>：会调起系统授权弹窗，由系统完成写入；本应用不会读取相册中你未选择的其它内容。</li>
+    <li>本应用不接入任何第三方统计、广告、推送、崩溃上报、社交登录等 SDK。</li>
+  </ol>
+
+  <h2>七、未成年人保护</h2>
+  <p>本应用不面向未成年人单独收集任何信息，也不包含社交、支付、广告等功能。由于所有数据都保存在本机，未成年人使用时不会向开发者或第三方传输任何内容。监护人如对未成年人使用有疑问，可通过 <span class="mail">532681373@qq.com</span> 与我们联系。</p>
+
+  <h2>八、你的权利</h2>
+  <p>由于本应用不保留任何服务器端数据，你的权利可通过设备本机直接行使：</p>
+  <ul>
+    <li><strong>查看 / 更正</strong>：在应用内直接查看照片与地点，编辑合集名称、简介与地点名。</li>
+    <li><strong>删除</strong>：删除单张照片（进入回收站，30 天内可恢复）→ 清空回收站 → 彻底删除文件与索引。</li>
+    <li><strong>撤回同意</strong>：在设置中关闭「拍照记录位置」，或在系统设置中撤回相机 / 麦克风 / 位置 / 文件权限。</li>
+    <li><strong>彻底清除</strong>：卸载本应用会清除沙箱内的索引、缩略图与设置；照片与 <code>栖影数据.txt</code> 位于你选择的公共文件夹中，卸载不会删除，需你自行在文件管理器中删除。</li>
+    <li><strong>导出</strong>：可随时把照片 / 视频导出到系统相册。</li>
+  </ul>
+
+  <h2>九、数据安全</h2>
+  <ul>
+    <li>应用不联网，不存在传输环节的数据泄露风险。</li>
+    <li>照片与视频保存在系统公共目录，其安全性由系统文件权限与你的设备锁屏共同保障。</li>
+    <li>索引与缩略图保存在应用沙箱内，受系统沙箱隔离保护。</li>
+    <li>建议你为设备设置锁屏密码，并定期备份重要照片（本应用不提供云备份）。</li>
+  </ul>
+
+  <h2>十、数据保留期限</h2>
+  <ul>
+    <li>照片、视频、合集数据：保存至你主动删除为止。</li>
+    <li>回收站：删除后保留 30 天，到期自动清理；也可随时手动「清空回收站」。</li>
+    <li>缩略图缓存：随照片删除或系统清理缓存而移除，缺失时会自动重新生成。</li>
+    <li>卸载应用后，沙箱数据立即清除；公共文件夹中的媒体文件与 <code>栖影数据.txt</code> 仍然保留。</li>
+  </ul>
+
+  <h2>十一、本政策的更新</h2>
+  <p>我们可能会因功能变化或法规要求更新本政策。更新后会在本页面标注新的「生效日期」，并在应用内「设置 → 关于 → 隐私政策」同步更新。若涉及处理方式的重大变化，会在应用内以显著方式提示。</p>
+
+  <h2>十二、联系我们</h2>
+  <p>如对本政策有疑问、意见或投诉，或需要行使上述权利，请联系：</p>
+  <p><strong>邮箱：532681373@qq.com</strong><br>我们会在收到邮件后 15 个工作日内回复。</p>
+
+  <footer>
+    本政策适用于 HarmonyOS 版本的「栖影」应用。<br>
+    页面地址：https://&lt;你的 GitHub 用户名&gt;.github.io/qiy-privacy/
+  </footer>
+</div>
+</body>
+</html>
